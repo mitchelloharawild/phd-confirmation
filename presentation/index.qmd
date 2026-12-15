@@ -17,6 +17,17 @@ format:
     include-after-body: animate.html
 callout-appearance: simple
 bibliography: citations.bib
+pagetitle: "Reconciliation of structured time series forecasts with graphs"
+date: 2024-02-06
+author: "Mitchell O'Hara-Wild"
+citation:
+  event-title: "PhD confirmation presentation"
+  event-place: "Melbourne, Australia"
+  genre: "Review panel"
+slides-hub:
+  slug: phd-confirmation
+  listed: false
+  entry: presentation/index.html
 ---
 
 ```{r}
