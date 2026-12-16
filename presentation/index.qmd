@@ -24,7 +24,8 @@ citation:
   event-title: "PhD confirmation presentation"
   event-place: "Melbourne, Australia"
   genre: "Review panel"
-slides-hub:
+hub:
+  repo: mitchelloharawild/slides
   slug: phd-confirmation
   listed: false
   entry: presentation/index.html
